@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Stored Students</title>
+    <style>
+        body{font-family: Arial;}
+        table{
+            width: 70%;
+            margin: 50px auto;
+            border-collapse: collapse;
+        }
+        th, td{
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+        th{background: #4facfe;}
+    </style>
+</head>
+<body>
+
+<h2 style="text-align:center">Saved Student Data</h2>
+
+<table>
+<tr>
+    <th>ID</th>
+    <th>First Name</th>
+    <th>Last Name</th>
+    <th>Email</th>
+    <th>Age</th>
+</tr>
+
+{% for s in students %}
+<tr>
+    <td>{{ s[0] }}</td>
+    <td>{{ s[1] }}</td>
+    <td>{{ s[2] }}</td>
+    <td>{{ s[3] }}</td>
+    <td>{{ s[4] }}</td>
+</tr>
+{% endfor %}
+</table>
+
+</body>
+</html>
